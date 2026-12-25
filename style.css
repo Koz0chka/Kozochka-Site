@@ -284,6 +284,15 @@ a:hover {
     box-shadow: 0 4px 10px rgba(0,0,0,0.2);
 }
 
+.intro {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
 @keyframes fadeIn {
     from { opacity: 0; }
     to { opacity: 1; }
